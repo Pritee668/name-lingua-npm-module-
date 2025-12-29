@@ -1,0 +1,20 @@
+{
+	"name": "name-lingua",
+	"version": "1.1.0",
+	"description": "Write personal names in multiple languages and scripts",
+	"type": "module",
+	"main": "src/index.js",
+	"keywords": [
+		"name",
+		"language",
+		"transliteration",
+		"i18n",
+		"unicode",
+		"multilingual"
+	],
+	"author": "Pritee Gupta",
+	"license": "MIT",
+	"dependencies": {
+		"transliteration": "^2.3.5"
+	}
+}
